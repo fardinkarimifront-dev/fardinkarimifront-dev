@@ -1,46 +1,58 @@
+🕶️ SYSTEM ONLINE
 
-# 👋 Hi, I'm Fardin Karimi
+<div align="center">
 
-### 💻 Front-End Developer
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=25&duration=3000&pause=1000&color=00FF9C&center=true&vCenter=true&width=600&lines=Hello%2C+World!;Welcome+to+my+GitHub;Code.+Debug.+Repeat.;Building+the+Future+%F0%9F%9A%80" />
 
-I'm a passionate Front-End Developer who loves creating modern, responsive, and user-friendly websites.
+> INITIALIZING DEVELOPER PROFILE...
 
----
+Not just coding. Creating something extraordinary.
 
-### 🚀 Technologies & Skills
+!Profile Views
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,js,tailwind,bootstrap" />
-</p>
+</div>
 
-### 🌱 Currently Learning
+whoami
+bash
+$ whoami
+Developer
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=react" />
-</p>
+$ cat mindset.txt
+Think Different.
+Build Different.
+Never Stop Learning.
 
-### 📊 GitHub Statistics
+🖤 Passionate about technology
+⚡ Turning ideas into reality
+🧠 Always learning new things
+🎯 Focused on becoming better every day
+> TECH_STACK
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=fardinkarimifront-dev&show_icons=true&theme=tokyonight" />
-</p>
+<!-- Add your skills here -->
 
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=fardinkarimifront-dev&theme=tokyonight" />
-</p>
+> GITHUB_STATS
 
----
+<div align="center">
 
-### 🤝 Connect With Me
+!GitHub Stats
 
-<p align="left">
-  <a href="https://github.com/fardinkarimifront-dev">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-</p>
+!Top Languages
 
----
+</div>
 
-<p align="center">
-  <b>✨ Keep Learning, Keep Building! ✨</b>
-</p>
+> CURRENT_STATUS
+text
+[+] Learning new technologies
+[+] Building cool projects
+[+] Improving my skills
+[!] Sleep not found...
+
+> CONNECT
+
+<div align="center">
+
+"Code is the closest thing I have to magic."
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=00FF9C&height=100&section=footer"/>
+
+</div>
