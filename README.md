@@ -1,58 +1,84 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&duration=3000&pause=1000&color=00FF41&center=true&vCenter=true&width=600&lines=Hello+World!;I'm+Fardin+Karimifront;Frontend+Developer;Learning+React+%F0%9F%9A%80" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&duration=3000&pause=1000&color=00FF41&center=true&vCenter=true&width=600&lines=Hello+World!;I'm+Fardin+Karimi;Frontend+Developer;Welcome+to+my+GitHub!" />
 
-> ACCESS GRANTED_
-
-Fardin Karimifront
-
+Fardin Karimi
 Junior Frontend Developer
 
-Turning ideas into interactive experiences.
+Building the web, one line at a time. 🟢
+
+<img src="https://komarev.com/ghpvc/?username=fardinkarimifront-dev&style=for-the-badge&color=00ff41&label=PROFILE+VIEWS" />
 
 </div>
 
-┌──[ WHOAMI ]
+🖥️ ABOUT_ME
+
+EN 🇬🇧
+
+Hey! I'm Fardin, a Junior Frontend Developer passionate about creating modern and interactive web experiences.
+
+💻 Working with HTML, CSS & JavaScript
+⚛️ Currently learning React
+🚀 Building creative frontend projects
+🧠 Always learning and improving
+
+FA 🇮🇷
+
+سلام! من فردین کریمی هستم، توسعه‌دهنده فرانت‌اند و علاقه‌مند به طراحی و ساخت تجربه‌های مدرن وب.
+
+💻 کار با HTML، CSS و JavaScript
+⚛️ در حال یادگیری React
+🚀 ساخت پروژه‌های خلاقانه فرانت‌اند
+🧠 همیشه در حال یادگیری و پیشرفت
+⚡ TECH_STACK
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=html,css,js,react,git,github,vscode&theme=dark" />
+
+</div>
+
+🚀 FEATURED_PROJECTS
+📸 Photography Website
+
+A personal photography website designed and developed from scratch using HTML & CSS.
+
+یک وب‌سایت عکاسی که از صفر با HTML و CSS طراحی و پیاده‌سازی شده است.
+
+HTML5
+CSS3
+Custom Frontend Design
+
+🔗 View Project / مشاهده پروژه
+
+📊 GITHUB_STATS
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=fardinkarimifront-dev&show_icons=true&theme=chartreuse-dark&hide_border=true&bg_color=0D1117&title_color=00FF41&icon_color=00FF41" width="100%" />
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=fardinkarimifront-dev&layout=compact&theme=chartreuse-dark&hide_border=true&bg_color=0D1117&title_color=00FF41" />
+
+<img src="https://streak-stats.demolab.com?user=fardinkarimifront-dev&theme=chartreuse-dark&hide_border=true&background=0D1117&ring=00FF41&fire=00FF41&currStreakLabel=00FF41" width="100%" />
+
+</div>
+
+🧩 CURRENT_STATUS
 bash
-> Name: Fardin
-> Role: Frontend Developer
-> Level: Junior
-> Status: Learning & Building
-> Focus: React.js
-> Mission: Build something extraordinary
-
-┌──[ TECH_STACK ]
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=html,css,js,react,vscode,git,github&theme=dark" />
-
-</div>
-
-┌──[ CURRENT_MISSION ]
-diff
-+ Mastering JavaScript
-+ Learning React.js
-+ Improving UI/UX skills
-+ Building creative websites
-- Stopping the learning process
-
-┌──[ DEVELOPER_MINDSET ]
-js
-while (alive) {
-    learn();
-    code();
-    build();
-    improve();
-}
+> System: ONLINE
+> Developer: Fardin Karimi
+> Role: Junior Frontend Developer
+> Learning: React.js
+> Status: Building & Improving
+> Next Mission: Create something awesome
 
 
 <div align="center">
 
-> SYSTEM STATUS: ONLINE
+KEEP CODING. KEEP CREATING.
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=00FF41&height=100&section=footer"/>
+هر روز یک قدم جلوتر. 🖤
 
-ACCESS TERMINATED // SEE YOU IN THE NEXT COMMIT
+<img src="https://capsule-render.vercel.app/api?type=waving&color=00FF41&height=100&section=footer" />
 
 </div>
